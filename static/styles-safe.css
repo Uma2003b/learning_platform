@@ -1,0 +1,50 @@
+/* Tailwind-Safe Custom Styles */
+
+/* Hero Section Background */
+.hero-section {
+    background-image: url('images/training_banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-section h1 {
+    color: #dcfce7 !important; /* Light green */
+}
+
+.hero-section p {
+    color: #f0fdf4 !important; /* Very light green */
+}
+
+/* Sidebar Styles (Custom component not in Tailwind) */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    max-width: 600px;
+    height: 100vh;
+    background-color: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.cart-sidebar.open {
+    transform: translateX(0);
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 999;
+    display: none;
+}
+
+.overlay.open {
+    display: block;
+}
